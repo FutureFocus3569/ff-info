@@ -1,0 +1,193 @@
+t=2025-08-04T11:24:27+1200 lvl=info msg="no configuration paths supplied"
+t=2025-08-04T11:24:27+1200 lvl=info msg="using configuration at default config path" path="/Users/courtneyeverest/Library/Application Support/ngrok/ngrok.yml"
+t=2025-08-04T11:24:27+1200 lvl=info msg="open config file" path="/Users/courtneyeverest/Library/Application Support/ngrok/ngrok.yml" err=nil
+t=2025-08-04T11:24:27+1200 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2025-08-04T11:24:30+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T11:24:30+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T11:24:30+1200 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:8001 url=https://1b631600d7ce.ngrok-free.app
+t=2025-08-04T11:29:00+1200 lvl=info msg="join connections" obj=join id=f0f820875c51 l=127.0.0.1:8001 r=146.70.50.170:58003
+t=2025-08-04T11:33:50+1200 lvl=info msg="join connections" obj=join id=d0caf071894d l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:56+1200 lvl=info msg="join connections" obj=join id=3176eb57246f l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=e14a4b478b6f l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=ddd1c2240b99 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=35df02fbe2af l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=89a6cbafe667 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=ee0e4ee5e99c l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=a53abb14fcf2 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=b8d1d47c7795 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=e699293ce7f7 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:33:57+1200 lvl=info msg="join connections" obj=join id=91487064fcc8 l=127.0.0.1:8001 r=146.70.50.170:58186
+t=2025-08-04T11:45:02+1200 lvl=info msg="join connections" obj=join id=433991c3558a l=127.0.0.1:8001 r=146.70.50.170:58592
+t=2025-08-04T11:47:40+1200 lvl=info msg="join connections" obj=join id=627eedc3334f l=127.0.0.1:8001 r=146.70.50.170:58592
+t=2025-08-04T11:49:43+1200 lvl=info msg="join connections" obj=join id=3bbedd968304 l=127.0.0.1:8001 r=146.70.50.170:58732
+t=2025-08-04T12:01:52+1200 lvl=info msg="join connections" obj=join id=d0346291bc6c l=127.0.0.1:8001 r=146.70.50.170:59499
+t=2025-08-04T12:05:58+1200 lvl=info msg="join connections" obj=join id=43db73b19ff8 l=127.0.0.1:8001 r=146.70.50.170:59499
+t=2025-08-04T12:15:06+1200 lvl=info msg="join connections" obj=join id=f96e125603fe l=127.0.0.1:8001 r=146.70.50.170:59996
+t=2025-08-04T12:27:45+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=9b6d5e919fa2 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T12:27:45+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T12:27:46+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T12:27:46+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T12:28:10+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=7177be849365 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T12:28:10+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T12:28:20+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to send authentication request: failed to fetch CRL. errors encountered: timed out fetching CRL"
+t=2025-08-04T12:28:22+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T12:28:22+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T12:56:57+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=e7fcf2456fe2 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T12:56:57+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T12:56:57+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T12:56:57+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T12:56:58+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T12:57:00+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T12:57:04+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T12:57:12+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T13:13:28+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T13:19:32+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T13:19:32+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T13:21:39+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=483bec4c9459 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T13:21:39+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T13:21:39+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T13:21:39+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T14:11:37+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=5345ea79d988 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T14:11:37+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T14:11:47+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:11:57+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:12:08+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:12:20+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:13:21+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:13:29+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T14:13:29+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T14:14:42+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=cbd74bd3ce3e clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T14:14:42+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T14:14:52+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:15:02+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:15:13+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:15:25+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:15:39+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:15:57+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:16:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:17:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:17:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:18:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:19:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:19:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:20:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:21:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:21:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:22:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:23:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:23:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:24:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:25:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:25:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:26:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:27:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:27:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:28:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:29:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:29:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:30:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:31:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:31:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:32:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:33:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:33:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:34:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:35:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:35:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:36:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:37:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:37:43+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:38:23+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:39:03+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:39:40+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T14:39:40+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T14:40:05+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=0f2e3a06b219 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T14:40:05+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T14:40:15+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp 3.105.185.27:443: i/o timeout"
+t=2025-08-04T14:40:25+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:40:36+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:40:48+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:41:02+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:41:13+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:41:39+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:42:19+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp 3.104.168.138:443: i/o timeout"
+t=2025-08-04T14:42:59+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:43:39+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:44:19+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:44:59+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:45:39+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:46:19+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:46:49+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:47:19+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:47:49+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:48:19+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:48:49+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: no such host"
+t=2025-08-04T14:49:19+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T14:49:19+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T14:55:51+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="read tcp 192.168.1.74:64308->13.54.73.251:443: read: connection reset by peer"
+t=2025-08-04T14:55:51+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T14:55:51+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T14:56:06+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8ab327823cd5 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T14:57:36+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=8f818e0b756d clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T14:57:36+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T14:57:46+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:57:57+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:58:08+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:58:20+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:58:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:58:52+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:59:18+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T14:59:58+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:00:38+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:01:18+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:01:58+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:02:38+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:03:18+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:03:58+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:04:38+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:10:08+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T15:10:08+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T15:10:32+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=6d1a0b6da0fd clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T15:10:32+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T15:10:42+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:10:53+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:11:04+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:11:16+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:11:30+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:11:48+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:12:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:12:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:13:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:14:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:14:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:15:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:16:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:16:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:17:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:18:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:18:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:19:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:20:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:20:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:21:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:22:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:22:54+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:23:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:24:14+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:25:57+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T15:25:57+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T15:27:24+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="read tcp 192.168.1.74:64850->13.54.73.251:443: read: connection reset by peer"
+t=2025-08-04T15:27:26+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=de6b4d511f00 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T15:27:26+1200 lvl=info msg="client session established" obj=tunnels.session
+t=2025-08-04T15:27:26+1200 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2025-08-04T15:28:35+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=d0c8849f5dee clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T15:28:35+1200 lvl=eror msg="session closed, starting reconnect loop" obj=tunnels.session obj=csess id=cef37e44194e err="session closed"
+t=2025-08-04T15:29:00+1200 lvl=eror msg="heartbeat timeout, terminating session" obj=tunnels.session obj=csess id=71a8e931a4d5 clientid=e0bc1ebc5968fc6ca32ca104ac09d7d3
+t=2025-08-04T15:29:00+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="session closed"
+t=2025-08-04T15:29:11+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:29:22+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:29:34+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:29:48+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:30:06+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:30:32+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"
+t=2025-08-04T15:31:12+1200 lvl=eror msg="failed to reconnect session" obj=tunnels.session err="failed to dial ngrok server with address \"connect.ngrok-agent.com:443\": dial tcp: lookup connect.ngrok-agent.com: i/o timeout"

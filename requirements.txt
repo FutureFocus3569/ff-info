@@ -1,0 +1,13 @@
+Django
+gunicorn
+flask==2.0.1
+django-heroku
+psycopg2-binary
+jinja2==3.0.1
+selenium>=4.0.0
+djangorestframework
+django-cors-headers
+
+python-dotenv
+xero-python
+requests
